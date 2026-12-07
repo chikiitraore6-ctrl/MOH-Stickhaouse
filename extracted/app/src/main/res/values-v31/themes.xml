@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MohStikHaouse.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/moh_black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/moh_black</item>
+        <item name="postSplashScreenTheme">@style/Theme.MohStikHaouse</item>
+    </style>
+</resources>

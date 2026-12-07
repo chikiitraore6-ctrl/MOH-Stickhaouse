@@ -1,0 +1,6 @@
+{
+  "name": "MOH-StikHaouse",
+  "description": "Créateur de packs de stickers WhatsApp statiques et animés (WebP 512x512) à partir de photos, vidéos et GIF avec gestes tactiles, textes animés, audio et sauvegarde .mohpack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
